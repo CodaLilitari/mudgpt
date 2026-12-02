@@ -1778,8 +1778,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "7161c79d7b4d1c1b322dcfab753149326cf910e9ce26d78a1b164844c9ab0285",
-      "bytes": 12266
+      "sha256": "9fa39fb87a8a9e9da870af5ccdbb958e6d54aad9ccd29488d34b1b411383e113",
+      "bytes": 14035
     },
     {
       "path": "runtime-manifest.json",
@@ -1836,5 +1836,10 @@
       "sha256": "56b0099f8f07bd441bc4cc5ea92524368e045fc77ac4c9f5ba37c68ea541b0c7",
       "bytes": 2140
     }
-  ]
+  ],
+  "documentation_update": {
+    "date": "2026-12-02",
+    "scope": "Dated operational field note in README.md; public packaged code and v0.4.0 release assets unchanged.",
+    "release_tag_unchanged": "v0.4.0"
+  }
 }

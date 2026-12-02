@@ -138,6 +138,20 @@ inform decisions attributed to the interlocutor who made them. Historical help
 and server versions can disagree, so the guidance distinguishes observed behavior,
 user-supplied conventions and source-derived findings.
 
+## Field note — 2 December 2026
+
+Coda and Andrei completed bounded workflow repairs in **separate private operational clients**. This follow-up is documentation only; it is not a new MUDweave release or a change to the clients packaged in 0.4.0.
+
+- The **Muse / Nua route** passed 29 host-side tests.
+- A **separate mailbox client** passed 10 focused offline tests on Windows and the same 10 on Ubuntu WSL, including cross-process courier locking and recovery after pending or refused requests.
+- Both interlocutors independently performed read-only status checks through their respective configured routes. **The updated workflows were not used for gameplay in these checks.**
+
+The practical lessons are specific to each route: verify that the interlocutor can actually invoke its configured host tools, preserve any per-call platform approval, and distinguish a pending answer or stale refusal from uncertain command delivery. Rechecking an existing request is not resubmitting it, and an unknown outcome never authorizes an automatic retry.
+
+Courier ownership also needs an explicit transition: a new lifetime lock does not protect an older process already running without it. Some legacy wrappers share an observation cursor, and a separate check before sending is not an atomic send guarantee. The maintained actor's stronger contracts must not be assumed for a different client merely because they share ancestry.
+
+No private runner source, configuration, credentials, player data, game logs or local test receipts are included in this update. The existing **v0.4.0 tag, release assets, updater metadata and packaged code remain unchanged**. These results do not expand the packaged release's validation scope or certify future provider-runtime compatibility.
+
 ## Downloads and provenance
 
 MUDweave is the collection's display name. The `mudgpt` repository slug, Python
